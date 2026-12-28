@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>YSKlanet Windows</string>
+<key>CFBundleDisplayName</key><string>YSKlanet Windows</string>
+<key>CFBundleExecutable</key><string>OrbitWindows</string>
+<key>CFBundleIdentifier</key><string>studio.ysk.planet.windows</string>
+<key>CFBundleIconFile</key><string>Planet.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>7.1.1</string>
+<key>CFBundleVersion</key><string>13</string>
+<key>CFBundleDevelopmentRegion</key><string>ru</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSAudioCaptureUsageDescription</key><string>Микшер регулирует громкость выбранной программы до конца сеанса. Звук не сохраняется. The mixer adjusts one selected app at a time without saving audio.</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>С вашего согласия отключить выбранные наушники один раз при засыпании Mac. Disconnect your selected headphones once when this Mac sleeps.</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>© 2026 YSKlanet contributors · MIT</string>
+</dict></plist>
