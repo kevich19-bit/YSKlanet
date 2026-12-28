@@ -1,0 +1,51 @@
+YSKlanet 7.1.1  /  macOS 14+  /  Apple Silicon + Intel
+https://github.com/kevich19-bit/YSKlanet/releases/tag/v7.1.1
+
+РУССКИЙ
+
+1. Перетащите YSKlanet в папку Applications («Программы»).
+2. Для управления окнами и расширенной сводки перенесите туда же
+   YSKlanet Windows. Обе программы предназначены для Mac.
+3. Извлеките образ. Откройте YSKlanet из «Программ».
+   Ищите значок в строке меню рядом с часами.
+
+Уже пользуетесь приложением? Сначала сохраните проекты и резервную
+копию прежних программ. Перед заменой завершите обе программы через ⌘Q.
+
+ПЕРВЫЙ ЗАПУСК
+
+Сборка имеет локальную подпись без Developer ID и нотарификации Apple.
+Если macOS не смогла проверить разработчика, сначала проверьте источник.
+Только если доверяете этой копии, откройте «Системные настройки» →
+«Конфиденциальность и безопасность», найдите сообщение о YSKlanet
+и нажмите «Всё равно открыть», если такая кнопка доступна.
+Для помощника macOS может отдельно запросить подтверждение.
+Если система сообщает о повреждении или вредоносном ПО, не запускайте
+приложение. Не отключайте Gatekeeper.
+
+https://support.apple.com/ru-ru/guide/mac-help/mh40616/mac
+
+ENGLISH
+
+1. Drag YSKlanet to Applications.
+2. For window management and extra sensor readings, drag YSKlanet Windows
+   to the same folder. Both apps run on macOS.
+3. Eject the disk image. Launch YSKlanet from Applications.
+   Look for the icon in the menu bar near the clock.
+
+Upgrading? Save your work, back up your projects and both apps, and quit
+both with Command-Q before replacing them.
+
+FIRST LAUNCH
+
+The apps are locally signed without Developer ID or Apple notarization.
+If macOS cannot verify the developer, check where the file came from.
+Only if you trust this copy, open System Settings → Privacy & Security,
+find the message for YSKlanet and choose Open Anyway if offered.
+The helper may require its own confirmation. If macOS reports damage
+or malware, do not open the app. Keep Gatekeeper enabled.
+
+https://support.apple.com/guide/mac-help/mh40616/mac
+
+CODE LICENSE  /  ЛИЦЕНЗИЯ КОДА
+Bundled font licenses are in each app’s Contents/Resources/Fonts folder.

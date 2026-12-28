@@ -1,6 +1,6 @@
 # YSKlanet 7.1.1 for macOS
 
-**YSKlanet Windows → Summary → Check SMART** makes a single, read-only request to the internal boot SSD. Switching apps keeps the summary open but stops readings and clears the app list and SSD result. Press the corresponding button to start again. A drive result expires after five minutes. Unsupported readings are shown as dashes. The battery charge-capacity ratio can differ from Apple's Maximum Capacity in System Settings. Pointer effects slow down when idle. This release is available as source for local builds. Do not distribute ad-hoc app bundles.
+**YSKlanet Windows → Summary → Check SMART** makes a single, read-only request to the internal boot SSD. Switching apps keeps the summary open but stops readings and clears the app list and SSD result. Press the corresponding button to start again. A drive result expires after five minutes. Unsupported readings are shown as dashes. The battery charge-capacity ratio can differ from Apple's Maximum Capacity in System Settings. Pointer effects slow down when idle. Get the [prebuilt disk image](../INSTALL.en.md) or [build from source](../BUILD.en.md). The apps are locally signed without Developer ID or notarization.
 
 Home opens with a greeting, system volume, idle sleep controls, network throughput, disk usage, battery and thermal readings. The menu bar opens a compact version. Click a row for details. Use **Summary** in YSKlanet Windows to start optional measurements for fans and connected app sockets. Per-app bandwidth is unavailable. The idle timer stays in Focus until started.
 
@@ -11,6 +11,10 @@ The images below illustrate version 7.0.1. See the changelog for the latest chan
 YSKlanet keeps the current project's next task, notes, files, apps and focus timer in the menu bar and an optional overlay beside the camera. The [MIT license](../LICENSE) covers the application. The [bundled fonts](Typography.md) use the SIL Open Font License. No paid services are required.
 
 ## Start here
+
+For the standard Finder installation, [download and install the DMG](../INSTALL.en.md) and continue with the language and project settings below.
+
+### Optional source build
 
 Build locally on macOS 14+ with Swift 6, Apple Command Line Tools and Python 3 for verification. The local release was built on Apple Silicon using Swift 6.3.3 and SDK 26.5. The per-app mixer requires 14.2 or newer. Single-window MOV recording requires 15 or newer.
 
